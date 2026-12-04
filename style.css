@@ -1997,3 +1997,99 @@ html {
     transform: none;
   }
 }
+
+
+/* Gift voucher promotion — BRIZZZ_WARSZTAT */
+.gift-voucher-teaser {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(52px, 7vw, 88px) 0;
+  background:
+    radial-gradient(ellipse at 12% 50%, rgba(255,106,0,.13), transparent 42%),
+    linear-gradient(115deg, #111214, #1a1512 55%, #101113);
+  border-top: 1px solid rgba(255,106,0,.28);
+  border-bottom: 1px solid rgba(255,106,0,.35);
+}
+.gift-voucher-teaser__inner {
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 64px);
+}
+.gift-voucher-art {
+  position: relative;
+  min-height: 310px;
+  padding: 28px;
+  overflow: hidden;
+  border: 1px solid #ff7900;
+  border-radius: 15px;
+  background:
+    radial-gradient(ellipse at 88% 18%, rgba(255,111,0,.24), transparent 45%),
+    linear-gradient(135deg, #242424, #090a0b 70%);
+  box-shadow: 0 18px 50px rgba(0,0,0,.38), inset 0 0 30px rgba(255,106,0,.07);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+.gift-voucher-art:before, .gift-voucher-art:after {
+  content: "";
+  position: absolute;
+  width: 180px; height: 180px;
+  border: 1px solid rgba(255,121,0,.22);
+  border-radius: 50%;
+  right: -80px; bottom: -100px;
+}
+.gift-voucher-art:after { width: 125px; height: 125px; right: -52px; bottom: -73px; }
+.gift-voucher-art__top { color:#f5f5f5; font-weight:900; letter-spacing:2px; text-align:left; }
+.gift-voucher-art__top span { color:#ff7900; }
+.gift-voucher-art__rule { height:1px; background:linear-gradient(90deg,#ff7900,transparent); }
+.gift-voucher-art__icon { font-size:35px; filter: drop-shadow(0 0 12px rgba(255,121,0,.35)); }
+.gift-voucher-art__title { color:#fff; font-size:clamp(23px,3vw,34px); font-weight:900; letter-spacing:2px; }
+.gift-voucher-art__subtitle { color:#c9c9c9; font-size:13px; letter-spacing:4px; }
+.gift-voucher-art__amount { color:#ff7900; font-size:clamp(23px,3vw,34px); font-weight:900; letter-spacing:2px; }
+.gift-voucher-art__footer { color:#aaa; font-size:11px; letter-spacing:2px; }
+.gift-voucher-copy { max-width:620px; }
+.gift-voucher-kicker { color:#ff7900; font-size:12px; font-weight:900; letter-spacing:4px; margin-bottom:15px; }
+.gift-voucher-copy h2 { color:#fff; font-size:clamp(28px,3.7vw,44px); line-height:1.13; margin:0 0 18px; }
+.gift-voucher-copy p { color:#c5c5c5; line-height:1.7; font-size:16px; }
+.gift-voucher-copy .gift-voucher-highlight { color:#ff8a24; font-size:20px; font-weight:800; }
+.gift-voucher-button { margin-top:10px; }
+@media(max-width:760px) {
+ .gift-voucher-teaser__inner { grid-template-columns:1fr; }
+ .gift-voucher-art { min-height:260px; padding:22px; }
+ .gift-voucher-copy h2 { font-size:30px; }
+}
+
+
+/* Gift voucher — real BRIZZZ_WARSZTAT artwork */
+.gift-voucher-image-link { display:block; border-radius:15px; overflow:hidden; border:1px solid rgba(255,121,0,.7); box-shadow:0 18px 50px rgba(0,0,0,.38); line-height:0; }
+.gift-voucher-real-image { display:block; width:100%; height:auto; object-fit:contain; }
+.gift-voucher-image-link:focus-visible { outline:3px solid #ff7900; outline-offset:4px; }
+@media(max-width:760px) {
+  .gift-voucher-teaser { padding:42px 0; }
+  .gift-voucher-teaser__inner { gap:24px; }
+}
+
+/* Language selector on the gift voucher page */
+.language-note .language-list{display:flex;gap:10px;flex-wrap:wrap;padding:12px 0}.language-note .language-chip{cursor:pointer}
+
+
+/* BRIZZZ_WARSZTAT brand colors — consistent on every page */
+.header .brand,
+.header .brand:visited {
+  color: #ffffff !important;
+}
+.header .brand span {
+  color: var(--orange, #ff7900) !important;
+}
+
+/* Consistent header logo colors on every page */
+.header .brand .brand-orange { color: var(--orange, #ff7900) !important; }
+.header .brand .brand-white { color: #ffffff !important; }
+
+/* Gift voucher headings: consistent BRIZZZ orange + _WARSZTAT white */
+.gift-voucher-copy h2 .brand-orange,
+.voucher-copy h1 .brand-orange { color: #ff6a00 !important; }
+.gift-voucher-copy h2 .brand-white,
+.voucher-copy h1 .brand-white { color: #ffffff !important; }

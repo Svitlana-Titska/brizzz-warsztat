@@ -2,6 +2,17 @@
 (() => {
   const L = {
     pl: {
+      "Bon podarunkowy": "Bon podarunkowy",
+      "POMYSŁ NA PREZENT": "POMYSŁ NA PREZENT",
+      "BON PODARUNKOWY": "BON PODARUNKOWY",
+      "NA USŁUGI SERWISOWE": "NA USŁUGI SERWISOWE",
+      "DOWOLNA KWOTA": "DOWOLNA KWOTA",
+      "BĘDZIN · BRIZZZ_WARSZTAT": "BĘDZIN · BRIZZZ_WARSZTAT",
+      "Bon podarunkowy BRIZZZ_WARSZTAT": "Bon podarunkowy BRIZZZ_WARSZTAT",
+      "Podaruj bliskiej osobie praktyczny prezent — bon na usługi samochodowe w naszym warsztacie.": "Podaruj bliskiej osobie praktyczny prezent — bon na usługi samochodowe w naszym warsztacie.",
+      "Bon możesz zamówić na dowolną kwotę.": "Bon możesz zamówić na dowolną kwotę.",
+      "To dobry pomysł na prezent dla każdego kierowcy — na urodziny, święta lub bez specjalnej okazji.": "To dobry pomysł na prezent dla każdego kierowcy — na urodziny, święta lub bez specjalnej okazji.",
+      "Poznaj szczegóły i zamów →": "Poznaj szczegóły i zamów →",
       Usługi: "Usługi",
       Zgłoszenie: "Zgłoszenie",
       "O warsztacie": "O warsztacie",
@@ -693,6 +704,15 @@
       "Car mechanics · Diagnostics · Tyre service · Będzin ·",
     ],
   ];
+  rows.push(
+    ["Bon podarunkowy", "Подарунковий сертифікат", "Подарочный сертификат", "Gift voucher"],
+    ["POMYSŁ NA PREZENT", "ІДЕЯ ДЛЯ ПОДАРУНКА", "ИДЕЯ ДЛЯ ПОДАРКА", "GIFT IDEA"],
+    ["Bon podarunkowy BRIZZZ_WARSZTAT", "Подарунковий сертифікат BRIZZZ_WARSZTAT", "Подарочный сертификат BRIZZZ_WARSZTAT", "BRIZZZ_WARSZTAT Gift Voucher"],
+    ["Podaruj bliskiej osobie praktyczny prezent — bon na usługi samochodowe w naszym warsztacie.", "Подаруйте близькій людині практичний подарунок — сертифікат на автомобільні послуги в нашій майстерні.", "Подарите близкому человеку практичный подарок — сертификат на автомобильные услуги в нашей мастерской.", "Give someone close to you a practical gift — a voucher for car services at our workshop."],
+    ["Bon możesz zamówić na dowolną kwotę.", "Сертифікат можна замовити на будь-яку суму.", "Сертификат можно заказать на любую сумму.", "The voucher can be ordered for any amount."],
+    ["To dobry pomysł na prezent dla każdego kierowcy — na urodziny, święta lub bez specjalnej okazji.", "Це чудовий подарунок для кожного водія — на день народження, свята або без особливої нагоди.", "Это отличный подарок для любого водителя — на день рождения, праздники или без особого повода.", "A great gift for any driver — for birthdays, holidays or just because."],
+    ["Poznaj szczegóły i zamów →", "Дізнайтеся подробиці та замовте →", "Узнайте подробности и закажите →", "Learn more and order →"]
+  );
   rows.forEach(([pl, uk, ru, en]) => add(pl, uk, ru, en));
   add(
     "Np. Audi A4 2.0 TDI",
